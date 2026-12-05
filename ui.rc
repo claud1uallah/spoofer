@@ -1,0 +1,15 @@
+// Page resources. Embedded rather than shipped as loose files so the exe
+// stands alone; webui.cpp extracts them under %LOCALAPPDATA%\FavSpoofer\ui and
+// serves that folder as https://fav.local/.
+#pragma code_page(65001)
+
+1   ICON    "ui\\fav.ico"
+
+// asInvoker + PerMonitorV2 + declared OS support: no compatibility shims, no
+// blurry scaling, and the page opens without a UAC round trip.
+1   24      "app.manifest"
+
+100 RCDATA  "ui\\index.html"
+101 RCDATA  "ui\\style.css"
+102 RCDATA  "ui\\app.js"
+103 RCDATA  "ui\\fav-logo.png"
